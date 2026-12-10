@@ -14,6 +14,7 @@ def createModel(modelConfig: ModelConfig):
     hidden_size = modelConfig.hidden_size
     num_layers = modelConfig.num_layers
 
+    #print(f"inputFeatureSize: {inputFeatureSize}, outputFeatureSize: {outputFeatureSize}, hidden_size: {hidden_size}, num_layers: {num_layers}")
     device = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     model = Seq2Seq(
         inputFeatureSize, outputFeatureSize, hidden_size, num_layers, device

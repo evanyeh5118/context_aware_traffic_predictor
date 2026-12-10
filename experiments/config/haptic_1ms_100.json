@@ -1,0 +1,9 @@
+{
+  "NAME":"haptic_1ms_100",
+  "LEN_WINDOW": 100,
+  "SAMPLING_TIME": 0.001,
+  "TRAIN_RATIO": 0.7,
+  "CONTEXT_IDXS": [4, 8, 12],
+  "DIM_DATA": 3,
+  "DPDR_PARAMS": {"dbParameter": 0.05, "alpha": 0.05, "mode": "fixed"}
+}

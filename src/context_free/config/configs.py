@@ -67,7 +67,7 @@ class MetaConfig:
 @dataclass
 class TrainingConfig:
     num_epochs: int = 50
-    learning_rate: float = 0.005
+    learning_rate: float = 0.001
     batch_size: int = 8192
     teacher_forcing_ratio: float = 0.2
     

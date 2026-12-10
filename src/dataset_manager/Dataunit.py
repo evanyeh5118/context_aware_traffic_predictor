@@ -1,5 +1,6 @@
 import numpy as np
 import pandas as pd
+import pickle
 
 from .DeadbandReduction import DataReductionForDataUnit
 from .Helper import resampleData
@@ -119,6 +120,15 @@ class DataUnit:
         df.insert(0, "Time", timestamps_arr)
         df.insert(1, "Transmition Flags", transmission_flags_arr)
         df.to_csv(filename, index=False)
+
+    def saveDataUnitPickle(self, filename):
+        with open(filename, 'wb') as f:
+            pickle.dump(self, f)
+    
+    @staticmethod
+    def loadDataUnitPickle(filename):
+        with open(filename, 'rb') as f:
+            return pickle.load(f)
 
     # ====================================================================
     # ===================== For Dataset Processing =======================
